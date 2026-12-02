@@ -1,0 +1,7 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+LGN.V,CA,CAD,Energy,Oil & Gas E&P,1073559424.0,1.55,1.58,1.9,6.8,0.56,1622881,65.8,True,68.2,"at resistance, volume drying up"
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1550797440.0,4.24,4.27,0.7,5.7,1.4,1150788,58.8,True,87.3,"at resistance, volume 1.4×, RSI rising"
+VITL-UN.TO,CA,CAD,Real Estate,REIT - Healthcare Facilities,1210089728.0,4.84,4.899,1.2,10.0,1.25,3901710,56.9,True,70.8,"at resistance, volume drying up, RSI rising"
+AP-UN.TO,CA,CAD,Real Estate,REIT - Office,857281792.0,4.13,4.274,3.5,16.6,0.93,6724841,42.8,False,43.7,"approaching resistance, volume drying up"
+COUR,US,USD,Consumer Defensive,Education & Training Services,966339520.0,3.822,3.98,4.1,17.2,0.63,24492898,46.2,False,40.1,"approaching resistance, volume drying up"
+ORC,US,USD,Real Estate,REIT - Mortgage,919434048.0,4.88,4.977,2.0,17.3,0.85,29039703,57.0,True,62.6,"at resistance, RSI rising"
