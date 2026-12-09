@@ -1,0 +1,7 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+ALK.TO,CA,CAD,Basic Materials,Gold,2377196288.0,1.74,1.805,3.7,32.7,1.44,438324,57.6,True,65.0,"approaching resistance, volume 1.4×, RSI rising"
+LGN.V,CA,CAD,Energy,Oil & Gas E&P,1059707072.0,1.52,1.58,3.9,6.0,2.13,1606729,57.7,True,80.9,"approaching resistance, volume 2.1×"
+VITL-UN.TO,CA,CAD,Real Estate,REIT - Healthcare Facilities,1197588736.0,4.79,4.96,3.5,11.4,0.76,3734609,51.3,True,57.1,"approaching resistance, volume drying up"
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1499591936.0,4.1,4.27,4.1,5.7,1.26,1310227,44.7,True,50.2,approaching resistance
+ABEV,US,USD,Consumer Defensive,Beverages - Brewers,43467522048.0,2.82,2.95,4.6,13.0,1.27,53034795,51.8,True,52.6,"approaching resistance, RSI rising"
+ORC,US,USD,Real Estate,REIT - Mortgage,909060992.0,4.82,4.97,3.1,17.2,1.08,30291994,53.2,True,60.2,"approaching resistance, volume drying up"
