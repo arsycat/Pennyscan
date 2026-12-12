@@ -1,0 +1,6 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+ALK.TO,CA,CAD,Basic Materials,Gold,2336210176.0,1.71,1.81,5.8,33.1,2.84,643648,54.2,True,52.1,"approaching resistance, volume 2.8×"
+LGN.V,CA,CAD,Energy,Oil & Gas E&P,1063170176.0,1.535,1.58,2.9,6.0,0.71,1619151,59.8,True,60.7,at resistance
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1466674176.0,4.01,4.27,6.5,6.0,1.84,1531355,39.2,False,51.0,"approaching resistance, volume 1.8×"
+NXDR,US,USD,Communication Services,Internet Content & Information,889606720.0,2.3,2.35,2.2,25.7,2.17,6514171,60.8,True,71.7,"at resistance, volume 2.2×"
+SABR,US,USD,Technology,Software - Infrastructure,747009152.0,1.85,1.98,7.0,26.1,1.25,9856304,53.7,True,44.2,"approaching resistance, volume drying up, RSI rising"
