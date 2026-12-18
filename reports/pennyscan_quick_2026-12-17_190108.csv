@@ -1,0 +1,6 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+VZLA.TO,CA,CAD,Basic Materials,Other Industrial Metals & Mining,1675058176.0,4.7,4.83,2.8,34.2,0.66,5613115,56.1,True,58.6,"at resistance, volume drying up, RSI rising"
+LGN.V,CA,CAD,Energy,Oil & Gas E&P,1073559424.0,1.55,1.56,0.6,4.7,0.74,1466894,63.5,True,71.6,"at resistance, RSI rising"
+DIV.TO,CA,CAD,Industrials,Specialty Business Services,649109440.0,3.43,3.564,3.9,10.1,1.44,2174073,46.2,False,55.3,"approaching resistance, volume 1.4×"
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1484961792.0,4.06,4.27,5.2,9.5,2.65,2296077,47.0,False,57.4,"approaching resistance, volume 2.7×"
+QTRH.TO,CA,CAD,Technology,Communication Equipment,331916768.0,2.31,2.42,4.8,25.4,1.13,439837,50.1,False,41.1,"approaching resistance, volume drying up, RSI rising"
