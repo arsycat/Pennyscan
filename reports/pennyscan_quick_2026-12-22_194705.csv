@@ -1,0 +1,7 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+JOY.TO,CA,CAD,Energy,Oil & Gas E&P,330656896.0,4.9,4.92,0.4,22.1,1.76,1201165,57.6,True,80.7,"at resistance, volume 1.8×, RSI rising"
+DML.TO,CA,CAD,Energy,Uranium,2607682816.0,2.88,3.05,5.9,31.5,1.46,9743923,51.6,True,50.2,"approaching resistance, volume 1.5×, RSI rising"
+TF.TO,CA,CAD,Financial Services,Mortgage Finance,360573408.0,4.36,4.47,2.5,7.8,1.01,1479071,47.3,False,44.4,at resistance
+DIV.TO,CA,CAD,Industrials,Specialty Business Services,656679232.0,3.47,3.564,2.7,10.1,0.79,2194517,49.4,False,42.8,at resistance
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1521537152.0,4.16,4.27,2.6,9.5,2.84,3768340,53.4,False,83.2,"at resistance, volume 2.8×, RSI rising"
+COUR,US,USD,Consumer Defensive,Education & Training Services,1033464000.0,4.11,4.059,-1.2,19.6,1.42,23231853,60.2,True,77.8,"at resistance, volume 1.4×, RSI rising"
