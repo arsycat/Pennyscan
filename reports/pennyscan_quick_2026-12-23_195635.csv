@@ -1,0 +1,12 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+FWZ.TO,CA,CAD,Basic Materials,Other Industrial Metals & Mining,463249920.0,2.04,2.16,5.9,20.0,2.42,495995,48.4,False,46.3,"approaching resistance, volume 2.4×"
+LGN.V,CA,CAD,Energy,Oil & Gas E&P,1066633216.0,1.54,1.56,1.3,3.3,0.47,1394631,56.7,True,80.6,"at resistance, volume drying up, RSI rising"
+JOY.TO,CA,CAD,Energy,Oil & Gas E&P,323233984.0,4.79,5.0,4.4,24.1,1.32,1177978,53.5,True,61.2,"approaching resistance, volume 1.3×, RSI rising"
+TF.TO,CA,CAD,Financial Services,Mortgage Finance,358092384.0,4.33,4.47,3.2,7.3,1.07,1500495,45.7,False,43.6,approaching resistance
+DIV.TO,CA,CAD,Industrials,Specialty Business Services,668033920.0,3.53,3.564,1.0,10.1,0.62,2192562,54.0,False,52.8,"at resistance, RSI rising"
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1532509824.0,4.19,4.27,1.9,9.5,0.4,3778628,55.4,True,68.2,"at resistance, RSI rising"
+VITL-UN.TO,CA,CAD,Real Estate,REIT - Healthcare Facilities,1185886336.0,4.74,4.96,4.6,10.0,0.59,3333297,51.7,False,42.7,"approaching resistance, volume drying up"
+COUR,US,USD,Consumer Defensive,Education & Training Services,1005601024.0,4.08,4.11,0.7,18.1,1.61,23983408,58.8,True,81.5,"at resistance, volume 1.6×, RSI rising"
+DNN,US,USD,Energy,Uranium,1828999680.0,2.01,2.13,6.0,30.7,1.47,45584328,51.2,False,40.6,"approaching resistance, volume 1.5×, RSI rising"
+ABUS,US,USD,Healthcare,Biotechnology,603973760.0,4.1,4.39,7.1,9.7,1.57,8604163,47.1,False,41.5,"approaching resistance, volume 1.6×"
+VISN,US,USD,Technology,Communication Equipment,928345536.0,4.65,4.57,-1.7,20.9,1.56,23188571,64.8,True,78.8,"at resistance, volume 1.6×, RSI rising"
