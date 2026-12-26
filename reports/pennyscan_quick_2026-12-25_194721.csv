@@ -1,0 +1,18 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+SSV.V,CA,CAD,Basic Materials,Other Precious Metals & Mining,173570224.0,0.41,0.42,2.4,31.2,0.42,451678,61.1,True,60.7,"at resistance, volume drying up, RSI rising"
+LGD.TO,CA,CAD,Basic Materials,Gold,1218605440.0,2.2,2.17,-1.4,29.9,0.77,4014546,63.8,True,53.6,"at resistance, RSI rising"
+VZLA.TO,CA,CAD,Basic Materials,Other Industrial Metals & Mining,1692877952.0,4.75,4.88,2.7,19.0,0.67,5354075,56.2,True,51.4,at resistance
+FWZ.TO,CA,CAD,Basic Materials,Other Industrial Metals & Mining,463249920.0,2.04,2.16,5.9,18.0,2.24,506029,48.4,False,47.7,"approaching resistance, volume 2.2×"
+MER.TO,CA,CAD,Energy,Oil & Gas E&P,1156157184.0,1.71,1.76,2.9,12.8,0.31,1192635,51.6,False,58.8,"at resistance, volume drying up, RSI rising"
+JOY.TO,CA,CAD,Energy,Oil & Gas E&P,323233984.0,4.79,5.0,4.4,17.4,1.35,1205922,53.5,True,56.4,"approaching resistance, volume 1.4×"
+DML.TO,CA,CAD,Energy,Uranium,2652955136.0,2.93,3.05,4.1,19.1,0.76,9676338,54.2,True,55.9,"approaching resistance, RSI rising"
+TF.TO,CA,CAD,Financial Services,Mortgage Finance,362227424.0,4.38,4.47,2.1,6.4,0.77,1491266,48.9,False,45.4,at resistance
+DIV.TO,CA,CAD,Industrials,Specialty Business Services,668033920.0,3.53,3.564,1.0,10.1,0.64,2150239,54.1,False,52.8,"at resistance, RSI rising"
+FLT.TO,CA,CAD,Industrials,Aerospace & Defense,302457248.0,0.41,0.43,4.9,26.5,0.68,322374,53.7,True,49.7,"approaching resistance, volume drying up, RSI rising"
+VITL-UN.TO,CA,CAD,Real Estate,REIT - Healthcare Facilities,1190890240.0,4.76,4.96,4.2,10.0,0.54,3323419,53.0,True,69.9,"approaching resistance, volume drying up, RSI rising"
+PNG.V,CA,CAD,Technology,Scientific & Technical Instruments,1293392896.0,3.48,3.5,0.6,25.0,0.54,3331028,57.1,True,65.1,"at resistance, volume drying up, RSI rising"
+QTRH.TO,CA,CAD,Technology,Communication Equipment,357780416.0,2.49,2.47,-0.8,22.3,1.08,461672,60.2,True,59.1,"at resistance, RSI rising"
+BTG,US,USD,Basic Materials,Gold,6454381056.0,4.9,5.15,5.1,27.1,0.56,108617721,51.7,True,53.2,"approaching resistance, volume drying up, RSI rising"
+COUR,US,USD,Consumer Defensive,Education & Training Services,1033464000.0,4.08,4.26,4.4,21.7,1.02,23874962,57.7,True,42.4,approaching resistance
+DNN,US,USD,Energy,Uranium,1856162944.0,2.05,2.13,3.9,30.7,0.93,45020469,53.8,True,43.6,"approaching resistance, RSI rising"
+ACB,US,USD,Healthcare,Drug Manufacturers - Specialty & Generic,280747840.0,4.27,4.36,2.1,20.8,1.63,3273771,55.8,False,69.9,"at resistance, volume 1.6×, RSI rising"
