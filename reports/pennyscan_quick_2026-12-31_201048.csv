@@ -1,0 +1,13 @@
+ticker,market,currency,sector,industry,market_cap,price,resistance,dist_to_res_pct,base_range_pct,vol_ratio,avg_dollar_vol,rsi,trend_up,score,setup
+NCX.V,CA,CAD,Basic Materials,Other Industrial Metals & Mining,987407616.0,2.96,3.13,5.7,24.5,1.13,1088185,54.4,True,51.8,"approaching resistance, volume drying up, RSI rising"
+SSV.V,CA,CAD,Basic Materials,Other Precious Metals & Mining,169362464.0,0.403,0.42,4.3,27.3,0.83,484625,57.3,True,46.8,"approaching resistance, volume drying up"
+FDY.TO,CA,CAD,Basic Materials,Copper,1499452288.0,3.47,3.7,6.6,23.3,1.44,2297093,52.9,False,42.2,"approaching resistance, volume 1.4×, RSI rising"
+HSTR.TO,CA,CAD,Basic Materials,Gold,749712192.0,2.63,2.79,6.1,22.4,0.85,1549023,57.8,True,41.6,"approaching resistance, volume drying up"
+ATX.TO,CA,CAD,Basic Materials,Gold,568452800.0,1.51,1.58,4.6,15.3,0.62,1055305,52.1,False,40.9,"approaching resistance, RSI rising"
+LUCA.V,CA,CAD,Basic Materials,Other Industrial Metals & Mining,240602080.0,0.87,0.88,1.1,27.5,1.12,492293,55.2,False,40.3,"at resistance, RSI rising"
+NICU.TO,CA,CAD,Basic Materials,Other Industrial Metals & Mining,473854624.0,1.51,1.56,3.3,25.8,1.11,661891,52.7,False,40.0,"approaching resistance, RSI rising"
+MER.TO,CA,CAD,Energy,Oil & Gas E&P,1149396096.0,1.7,1.76,3.5,12.8,0.99,1036152,50.4,False,46.2,"approaching resistance, volume drying up"
+TF.TO,CA,CAD,Financial Services,Mortgage Finance,354784384.0,4.29,4.47,4.2,6.4,1.02,1374572,43.6,False,47.4,"approaching resistance, volume drying up"
+DIV.TO,CA,CAD,Industrials,Specialty Business Services,671818816.0,3.55,3.564,0.4,10.1,0.48,2072139,55.9,True,70.8,"at resistance, volume drying up, RSI rising"
+SVI.TO,CA,CAD,Real Estate,Real Estate Services,1521537152.0,4.16,4.27,2.6,9.5,0.39,3726557,52.0,True,58.2,at resistance
+VITL-UN.TO,CA,CAD,Real Estate,REIT - Healthcare Facilities,1163369600.0,4.65,4.96,6.7,10.0,0.91,2849317,45.0,True,42.5,"approaching resistance, volume drying up"
